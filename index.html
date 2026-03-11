@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Promos Argentina</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Promos Argentina 🇦🇷</h1>
+
+</header>
+
+<section id="filtros">
+
+<select id="diaFiltro">
+
+<option value="todos">Todos los días</option>
+<option value="lunes">Lunes</option>
+<option value="martes">Martes</option>
+<option value="miercoles">Miércoles</option>
+<option value="jueves">Jueves</option>
+<option value="viernes">Viernes</option>
+
+</select>
+
+</section>
+
+<section id="promos"></section>
+
+<h2>Promos cerca tuyo</h2>
+
+<div id="map"></div>
+
+<script src="data/promos.js"></script>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="components/map.js"></script>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
